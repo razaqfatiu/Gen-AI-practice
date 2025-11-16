@@ -1,0 +1,42 @@
+[
+  {
+    "chunk_id": "sample_corpus_chunk_0",
+    "source_doc_id": "sample_corpus",
+    "chunk_text": "Artificial intelligence has revolutionized the way we interact with technology. Machine learning algorithms can now process vast amounts of data and identify patterns that would be impossible for humans to detect manually. Natural language processing enables computers to understand and generate human language, opening up new possibilities for communication and automation.\r\n\r\nThe field of computer ",
+    "start_offset": 0,
+    "end_offset": 400,
+    "chunk_index": 0
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_1",
+    "source_doc_id": "sample_corpus",
+    "chunk_text": "nication and automation.\r\n\r\nThe field of computer science continues to evolve at an unprecedented pace. From quantum computing to neural networks, researchers are constantly pushing the boundaries of what's possible. The integration of AI into everyday applications has made technology more accessible and powerful than ever before.\r\n\r\nData science combines statistics, computer science, and domain e",
+    "start_offset": 350,
+    "end_offset": 750,
+    "chunk_index": 1
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_2",
+    "source_doc_id": "sample_corpus",
+    "chunk_text": "ombines statistics, computer science, and domain expertise to extract insights from complex datasets. Data scientists use various tools and techniques including machine learning, data mining, and visualization to solve real-world problems. The demand for skilled data scientists continues to grow as organizations seek to leverage their data for competitive advantage.\r\n\r\nSoftware engineering princip",
+    "start_offset": 700,
+    "end_offset": 1100,
+    "chunk_index": 2
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_3",
+    "source_doc_id": "sample_corpus",
+    "chunk_text": "etitive advantage.\r\n\r\nSoftware engineering principles guide the development of robust and maintainable systems. Version control, testing, and continuous integration have become essential practices in modern development workflows. Agile methodologies emphasize iterative development and collaboration between cross-functional teams.\r\n\r\nCloud computing has transformed how organizations deploy and scal",
+    "start_offset": 1050,
+    "end_offset": 1450,
+    "chunk_index": 3
+  },
+  {
+    "chunk_id": "sample_corpus_chunk_4",
+    "source_doc_id": "sample_corpus",
+    "chunk_text": " has transformed how organizations deploy and scale applications. Services like Amazon Web Services, Google Cloud Platform, and Microsoft Azure provide scalable infrastructure that adapts to changing demands. This shift has enabled startups to build and scale products without massive upfront infrastructure investments.\r\n\r\n",
+    "start_offset": 1400,
+    "end_offset": 1724,
+    "chunk_index": 4
+  }
+]

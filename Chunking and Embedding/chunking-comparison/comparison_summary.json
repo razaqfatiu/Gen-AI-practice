@@ -1,0 +1,21 @@
+{
+  "comparison_date": "2025-11-10T20:39:43.235Z",
+  "strategies": [
+    {
+      "strategy": "fixed-size",
+      "chunk_count": 5,
+      "avg_words": 50.4,
+      "avg_chars": 384.8
+    },
+    {
+      "strategy": "boundary-aware",
+      "chunk_count": 6,
+      "avg_words": 43.33,
+      "avg_chars": 326.33
+    }
+  ],
+  "parameters": {
+    "chunk_size": 400,
+    "overlap": 50
+  }
+}

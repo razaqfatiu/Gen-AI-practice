@@ -1,0 +1,27 @@
+{
+  "name": "embeddings-openai",
+  "version": "1.0.0",
+  "description": "Generate embeddings using OpenAI API",
+  "type": "module",
+  "main": "embeddings_openai.ts",
+  "scripts": {
+    "embeddings": "tsx embeddings_openai.ts"
+  },
+  "keywords": [
+    "embeddings",
+    "openai",
+    "nlp"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "openai": "^4.20.0"
+  },
+  "devDependencies": {
+    "@types/dotenv": "^6.1.1",
+    "@types/node": "^20.11.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.3.3"
+  }
+}
